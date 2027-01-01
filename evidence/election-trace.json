@@ -1,0 +1,1010 @@
+{
+  "start": {
+    "ok": true,
+    "result": {
+      "leader": "P5"
+    },
+    "state": {
+      "events": [
+        {
+          "actor": "P1",
+          "at": 1798654106.7454128,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "P2",
+          "at": 1798654106.899989,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "P3",
+          "at": 1798654107.0680995,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "P4",
+          "at": 1798654107.1919074,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "P5",
+          "at": 1798654107.3585505,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "P5",
+          "at": 1798654107.3944597,
+          "detail": {
+            "targets": []
+          },
+          "kind": "ELECTION",
+          "message": "Bắt đầu bầu chọn; gửi đến ID cao hơn"
+        },
+        {
+          "actor": "P5",
+          "at": 1798654107.394838,
+          "detail": {},
+          "kind": "COORDINATOR",
+          "message": "P5 trở thành leader"
+        },
+        {
+          "actor": "P1",
+          "at": 1798654107.4015477,
+          "detail": {},
+          "kind": "LEADER",
+          "message": "Ghi nhận leader P5"
+        },
+        {
+          "actor": "P2",
+          "at": 1798654107.4025757,
+          "detail": {},
+          "kind": "LEADER",
+          "message": "Ghi nhận leader P5"
+        },
+        {
+          "actor": "P3",
+          "at": 1798654107.4038363,
+          "detail": {},
+          "kind": "LEADER",
+          "message": "Ghi nhận leader P5"
+        },
+        {
+          "actor": "P4",
+          "at": 1798654107.4053626,
+          "detail": {},
+          "kind": "LEADER",
+          "message": "Ghi nhận leader P5"
+        }
+      ],
+      "links": [],
+      "nodes": [
+        {
+          "detail": {
+            "algorithm": "Bully",
+            "electing": false,
+            "leader": "P5",
+            "priority": 1
+          },
+          "id": "P1",
+          "label": "P1",
+          "online": true
+        },
+        {
+          "detail": {
+            "algorithm": "Bully",
+            "electing": false,
+            "leader": "P5",
+            "priority": 2
+          },
+          "id": "P2",
+          "label": "P2",
+          "online": true
+        },
+        {
+          "detail": {
+            "algorithm": "Bully",
+            "electing": false,
+            "leader": "P5",
+            "priority": 3
+          },
+          "id": "P3",
+          "label": "P3",
+          "online": true
+        },
+        {
+          "detail": {
+            "algorithm": "Bully",
+            "electing": false,
+            "leader": "P5",
+            "priority": 4
+          },
+          "id": "P4",
+          "label": "P4",
+          "online": true
+        },
+        {
+          "detail": {
+            "algorithm": "Bully",
+            "electing": false,
+            "leader": "P5",
+            "priority": 5
+          },
+          "id": "P5",
+          "label": "P5",
+          "online": true
+        }
+      ],
+      "result": {
+        "leader": "P5"
+      }
+    }
+  },
+  "crash": {
+    "ok": true,
+    "result": {
+      "crashed": "P5",
+      "leader": "P4"
+    },
+    "state": {
+      "events": [
+        {
+          "actor": "P1",
+          "at": 1798654106.7454128,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "P2",
+          "at": 1798654106.899989,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "P3",
+          "at": 1798654107.0680995,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "P4",
+          "at": 1798654107.1919074,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "P1",
+          "at": 1798654107.4015477,
+          "detail": {},
+          "kind": "LEADER",
+          "message": "Ghi nhận leader P5"
+        },
+        {
+          "actor": "P2",
+          "at": 1798654107.4025757,
+          "detail": {},
+          "kind": "LEADER",
+          "message": "Ghi nhận leader P5"
+        },
+        {
+          "actor": "P3",
+          "at": 1798654107.4038363,
+          "detail": {},
+          "kind": "LEADER",
+          "message": "Ghi nhận leader P5"
+        },
+        {
+          "actor": "P4",
+          "at": 1798654107.4053626,
+          "detail": {},
+          "kind": "LEADER",
+          "message": "Ghi nhận leader P5"
+        },
+        {
+          "actor": "P2",
+          "at": 1798654107.5597885,
+          "detail": {
+            "targets": [
+              "P3",
+              "P4",
+              "P5"
+            ]
+          },
+          "kind": "ELECTION",
+          "message": "Bắt đầu bầu chọn; gửi đến ID cao hơn"
+        },
+        {
+          "actor": "P3",
+          "at": 1798654107.565985,
+          "detail": {},
+          "kind": "RECV_ELECTION",
+          "message": "Nhận ELECTION từ P2"
+        },
+        {
+          "actor": "P3",
+          "at": 1798654107.5675879,
+          "detail": {
+            "targets": [
+              "P4",
+              "P5"
+            ]
+          },
+          "kind": "ELECTION",
+          "message": "Bắt đầu bầu chọn; gửi đến ID cao hơn"
+        },
+        {
+          "actor": "P2",
+          "at": 1798654107.573811,
+          "detail": {},
+          "kind": "OK",
+          "message": "P3 còn sống và sẽ tiếp tục bầu chọn"
+        },
+        {
+          "actor": "P4",
+          "at": 1798654107.583327,
+          "detail": {},
+          "kind": "RECV_ELECTION",
+          "message": "Nhận ELECTION từ P2"
+        },
+        {
+          "actor": "P4",
+          "at": 1798654107.5836196,
+          "detail": {
+            "targets": [
+              "P5"
+            ]
+          },
+          "kind": "ELECTION",
+          "message": "Bắt đầu bầu chọn; gửi đến ID cao hơn"
+        },
+        {
+          "actor": "P2",
+          "at": 1798654107.5947227,
+          "detail": {},
+          "kind": "OK",
+          "message": "P4 còn sống và sẽ tiếp tục bầu chọn"
+        },
+        {
+          "actor": "P4",
+          "at": 1798654107.5956016,
+          "detail": {},
+          "kind": "RECV_ELECTION",
+          "message": "Nhận ELECTION từ P3"
+        },
+        {
+          "actor": "P3",
+          "at": 1798654107.5963027,
+          "detail": {},
+          "kind": "OK",
+          "message": "P4 còn sống và sẽ tiếp tục bầu chọn"
+        },
+        {
+          "actor": "P4",
+          "at": 1798654107.6019135,
+          "detail": {},
+          "kind": "OK",
+          "message": "P5 còn sống và sẽ tiếp tục bầu chọn"
+        },
+        {
+          "actor": "P3",
+          "at": 1798654107.6025288,
+          "detail": {},
+          "kind": "OK",
+          "message": "P5 còn sống và sẽ tiếp tục bầu chọn"
+        },
+        {
+          "actor": "P2",
+          "at": 1798654107.6031194,
+          "detail": {},
+          "kind": "OK",
+          "message": "P5 còn sống và sẽ tiếp tục bầu chọn"
+        },
+        {
+          "actor": "P1",
+          "at": 1798654107.603842,
+          "detail": {},
+          "kind": "LEADER",
+          "message": "Ghi nhận leader P5"
+        },
+        {
+          "actor": "P2",
+          "at": 1798654107.6081336,
+          "detail": {},
+          "kind": "LEADER",
+          "message": "Ghi nhận leader P5"
+        },
+        {
+          "actor": "P3",
+          "at": 1798654107.609622,
+          "detail": {},
+          "kind": "LEADER",
+          "message": "Ghi nhận leader P5"
+        },
+        {
+          "actor": "P4",
+          "at": 1798654107.6120937,
+          "detail": {},
+          "kind": "LEADER",
+          "message": "Ghi nhận leader P5"
+        },
+        {
+          "actor": "CONTROL",
+          "at": 1798654107.7782075,
+          "detail": {},
+          "kind": "CRASH",
+          "message": "Đã kill tiến trình leader P5"
+        },
+        {
+          "actor": "P4",
+          "at": 1798654107.8426993,
+          "detail": {},
+          "kind": "HEARTBEAT_TIMEOUT",
+          "message": "Không nhận heartbeat từ P5"
+        },
+        {
+          "actor": "P1",
+          "at": 1798654108.05935,
+          "detail": {},
+          "kind": "HEARTBEAT_TIMEOUT",
+          "message": "Không nhận heartbeat từ P5"
+        },
+        {
+          "actor": "P1",
+          "at": 1798654108.0595577,
+          "detail": {
+            "targets": [
+              "P2",
+              "P3",
+              "P4",
+              "P5"
+            ]
+          },
+          "kind": "ELECTION",
+          "message": "Bắt đầu bầu chọn; gửi đến ID cao hơn"
+        },
+        {
+          "actor": "P2",
+          "at": 1798654108.0601244,
+          "detail": {},
+          "kind": "RECV_ELECTION",
+          "message": "Nhận ELECTION từ P1"
+        },
+        {
+          "actor": "P1",
+          "at": 1798654108.0603385,
+          "detail": {},
+          "kind": "OK",
+          "message": "P2 còn sống và sẽ tiếp tục bầu chọn"
+        },
+        {
+          "actor": "P3",
+          "at": 1798654108.0609007,
+          "detail": {},
+          "kind": "RECV_ELECTION",
+          "message": "Nhận ELECTION từ P1"
+        },
+        {
+          "actor": "P1",
+          "at": 1798654108.0611198,
+          "detail": {},
+          "kind": "OK",
+          "message": "P3 còn sống và sẽ tiếp tục bầu chọn"
+        },
+        {
+          "actor": "P4",
+          "at": 1798654108.061554,
+          "detail": {},
+          "kind": "RECV_ELECTION",
+          "message": "Nhận ELECTION từ P1"
+        },
+        {
+          "actor": "P1",
+          "at": 1798654108.0617688,
+          "detail": {},
+          "kind": "OK",
+          "message": "P4 còn sống và sẽ tiếp tục bầu chọn"
+        },
+        {
+          "actor": "P1",
+          "at": 1798654108.0619593,
+          "detail": {},
+          "kind": "TIMEOUT",
+          "message": "P5 không phản hồi"
+        },
+        {
+          "actor": "P2",
+          "at": 1798654108.2104473,
+          "detail": {},
+          "kind": "HEARTBEAT_TIMEOUT",
+          "message": "Không nhận heartbeat từ P5"
+        },
+        {
+          "actor": "P3",
+          "at": 1798654108.3701124,
+          "detail": {},
+          "kind": "HEARTBEAT_TIMEOUT",
+          "message": "Không nhận heartbeat từ P5"
+        },
+        {
+          "actor": "P4",
+          "at": 1798654108.493357,
+          "detail": {},
+          "kind": "HEARTBEAT_TIMEOUT",
+          "message": "Không nhận heartbeat từ P5"
+        },
+        {
+          "actor": "P4",
+          "at": 1798654108.4938405,
+          "detail": {
+            "targets": [
+              "P5"
+            ]
+          },
+          "kind": "ELECTION",
+          "message": "Bắt đầu bầu chọn; gửi đến ID cao hơn"
+        },
+        {
+          "actor": "P4",
+          "at": 1798654108.4942026,
+          "detail": {},
+          "kind": "TIMEOUT",
+          "message": "P5 không phản hồi"
+        },
+        {
+          "actor": "P4",
+          "at": 1798654108.494261,
+          "detail": {},
+          "kind": "COORDINATOR",
+          "message": "P4 trở thành leader"
+        },
+        {
+          "actor": "P1",
+          "at": 1798654108.4954174,
+          "detail": {},
+          "kind": "LEADER",
+          "message": "Ghi nhận leader P4"
+        },
+        {
+          "actor": "P2",
+          "at": 1798654108.4970846,
+          "detail": {},
+          "kind": "LEADER",
+          "message": "Ghi nhận leader P4"
+        },
+        {
+          "actor": "P3",
+          "at": 1798654108.497993,
+          "detail": {},
+          "kind": "LEADER",
+          "message": "Ghi nhận leader P4"
+        }
+      ],
+      "links": [],
+      "nodes": [
+        {
+          "detail": {
+            "algorithm": "Bully",
+            "electing": true,
+            "leader": "P4",
+            "priority": 1
+          },
+          "id": "P1",
+          "label": "P1",
+          "online": true
+        },
+        {
+          "detail": {
+            "algorithm": "Bully",
+            "electing": false,
+            "leader": "P4",
+            "priority": 2
+          },
+          "id": "P2",
+          "label": "P2",
+          "online": true
+        },
+        {
+          "detail": {
+            "algorithm": "Bully",
+            "electing": false,
+            "leader": "P4",
+            "priority": 3
+          },
+          "id": "P3",
+          "label": "P3",
+          "online": true
+        },
+        {
+          "detail": {
+            "algorithm": "Bully",
+            "electing": false,
+            "leader": "P4",
+            "priority": 4
+          },
+          "id": "P4",
+          "label": "P4",
+          "online": true
+        },
+        {
+          "detail": {},
+          "id": "P5",
+          "label": "P5",
+          "online": false
+        }
+      ],
+      "result": {
+        "crashed": "P5",
+        "leader": "P4"
+      }
+    }
+  },
+  "recovered": {
+    "ok": true,
+    "result": {
+      "leader": "P5"
+    },
+    "state": {
+      "events": [
+        {
+          "actor": "P1",
+          "at": 1798654106.7454128,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "P2",
+          "at": 1798654106.899989,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "P3",
+          "at": 1798654107.0680995,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "P4",
+          "at": 1798654107.1919074,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "P1",
+          "at": 1798654107.4015477,
+          "detail": {},
+          "kind": "LEADER",
+          "message": "Ghi nhận leader P5"
+        },
+        {
+          "actor": "P2",
+          "at": 1798654107.4025757,
+          "detail": {},
+          "kind": "LEADER",
+          "message": "Ghi nhận leader P5"
+        },
+        {
+          "actor": "P3",
+          "at": 1798654107.4038363,
+          "detail": {},
+          "kind": "LEADER",
+          "message": "Ghi nhận leader P5"
+        },
+        {
+          "actor": "P4",
+          "at": 1798654107.4053626,
+          "detail": {},
+          "kind": "LEADER",
+          "message": "Ghi nhận leader P5"
+        },
+        {
+          "actor": "P2",
+          "at": 1798654107.5597885,
+          "detail": {
+            "targets": [
+              "P3",
+              "P4",
+              "P5"
+            ]
+          },
+          "kind": "ELECTION",
+          "message": "Bắt đầu bầu chọn; gửi đến ID cao hơn"
+        },
+        {
+          "actor": "P3",
+          "at": 1798654107.565985,
+          "detail": {},
+          "kind": "RECV_ELECTION",
+          "message": "Nhận ELECTION từ P2"
+        },
+        {
+          "actor": "P3",
+          "at": 1798654107.5675879,
+          "detail": {
+            "targets": [
+              "P4",
+              "P5"
+            ]
+          },
+          "kind": "ELECTION",
+          "message": "Bắt đầu bầu chọn; gửi đến ID cao hơn"
+        },
+        {
+          "actor": "P2",
+          "at": 1798654107.573811,
+          "detail": {},
+          "kind": "OK",
+          "message": "P3 còn sống và sẽ tiếp tục bầu chọn"
+        },
+        {
+          "actor": "P4",
+          "at": 1798654107.583327,
+          "detail": {},
+          "kind": "RECV_ELECTION",
+          "message": "Nhận ELECTION từ P2"
+        },
+        {
+          "actor": "P4",
+          "at": 1798654107.5836196,
+          "detail": {
+            "targets": [
+              "P5"
+            ]
+          },
+          "kind": "ELECTION",
+          "message": "Bắt đầu bầu chọn; gửi đến ID cao hơn"
+        },
+        {
+          "actor": "P2",
+          "at": 1798654107.5947227,
+          "detail": {},
+          "kind": "OK",
+          "message": "P4 còn sống và sẽ tiếp tục bầu chọn"
+        },
+        {
+          "actor": "P4",
+          "at": 1798654107.5956016,
+          "detail": {},
+          "kind": "RECV_ELECTION",
+          "message": "Nhận ELECTION từ P3"
+        },
+        {
+          "actor": "P3",
+          "at": 1798654107.5963027,
+          "detail": {},
+          "kind": "OK",
+          "message": "P4 còn sống và sẽ tiếp tục bầu chọn"
+        },
+        {
+          "actor": "P4",
+          "at": 1798654107.6019135,
+          "detail": {},
+          "kind": "OK",
+          "message": "P5 còn sống và sẽ tiếp tục bầu chọn"
+        },
+        {
+          "actor": "P3",
+          "at": 1798654107.6025288,
+          "detail": {},
+          "kind": "OK",
+          "message": "P5 còn sống và sẽ tiếp tục bầu chọn"
+        },
+        {
+          "actor": "P2",
+          "at": 1798654107.6031194,
+          "detail": {},
+          "kind": "OK",
+          "message": "P5 còn sống và sẽ tiếp tục bầu chọn"
+        },
+        {
+          "actor": "P1",
+          "at": 1798654107.603842,
+          "detail": {},
+          "kind": "LEADER",
+          "message": "Ghi nhận leader P5"
+        },
+        {
+          "actor": "P2",
+          "at": 1798654107.6081336,
+          "detail": {},
+          "kind": "LEADER",
+          "message": "Ghi nhận leader P5"
+        },
+        {
+          "actor": "P3",
+          "at": 1798654107.609622,
+          "detail": {},
+          "kind": "LEADER",
+          "message": "Ghi nhận leader P5"
+        },
+        {
+          "actor": "P4",
+          "at": 1798654107.6120937,
+          "detail": {},
+          "kind": "LEADER",
+          "message": "Ghi nhận leader P5"
+        },
+        {
+          "actor": "CONTROL",
+          "at": 1798654107.7782075,
+          "detail": {},
+          "kind": "CRASH",
+          "message": "Đã kill tiến trình leader P5"
+        },
+        {
+          "actor": "P4",
+          "at": 1798654107.8426993,
+          "detail": {},
+          "kind": "HEARTBEAT_TIMEOUT",
+          "message": "Không nhận heartbeat từ P5"
+        },
+        {
+          "actor": "P1",
+          "at": 1798654108.05935,
+          "detail": {},
+          "kind": "HEARTBEAT_TIMEOUT",
+          "message": "Không nhận heartbeat từ P5"
+        },
+        {
+          "actor": "P1",
+          "at": 1798654108.0595577,
+          "detail": {
+            "targets": [
+              "P2",
+              "P3",
+              "P4",
+              "P5"
+            ]
+          },
+          "kind": "ELECTION",
+          "message": "Bắt đầu bầu chọn; gửi đến ID cao hơn"
+        },
+        {
+          "actor": "P2",
+          "at": 1798654108.0601244,
+          "detail": {},
+          "kind": "RECV_ELECTION",
+          "message": "Nhận ELECTION từ P1"
+        },
+        {
+          "actor": "P1",
+          "at": 1798654108.0603385,
+          "detail": {},
+          "kind": "OK",
+          "message": "P2 còn sống và sẽ tiếp tục bầu chọn"
+        },
+        {
+          "actor": "P3",
+          "at": 1798654108.0609007,
+          "detail": {},
+          "kind": "RECV_ELECTION",
+          "message": "Nhận ELECTION từ P1"
+        },
+        {
+          "actor": "P1",
+          "at": 1798654108.0611198,
+          "detail": {},
+          "kind": "OK",
+          "message": "P3 còn sống và sẽ tiếp tục bầu chọn"
+        },
+        {
+          "actor": "P4",
+          "at": 1798654108.061554,
+          "detail": {},
+          "kind": "RECV_ELECTION",
+          "message": "Nhận ELECTION từ P1"
+        },
+        {
+          "actor": "P1",
+          "at": 1798654108.0617688,
+          "detail": {},
+          "kind": "OK",
+          "message": "P4 còn sống và sẽ tiếp tục bầu chọn"
+        },
+        {
+          "actor": "P1",
+          "at": 1798654108.0619593,
+          "detail": {},
+          "kind": "TIMEOUT",
+          "message": "P5 không phản hồi"
+        },
+        {
+          "actor": "P2",
+          "at": 1798654108.2104473,
+          "detail": {},
+          "kind": "HEARTBEAT_TIMEOUT",
+          "message": "Không nhận heartbeat từ P5"
+        },
+        {
+          "actor": "P3",
+          "at": 1798654108.3701124,
+          "detail": {},
+          "kind": "HEARTBEAT_TIMEOUT",
+          "message": "Không nhận heartbeat từ P5"
+        },
+        {
+          "actor": "P4",
+          "at": 1798654108.493357,
+          "detail": {},
+          "kind": "HEARTBEAT_TIMEOUT",
+          "message": "Không nhận heartbeat từ P5"
+        },
+        {
+          "actor": "P4",
+          "at": 1798654108.4938405,
+          "detail": {
+            "targets": [
+              "P5"
+            ]
+          },
+          "kind": "ELECTION",
+          "message": "Bắt đầu bầu chọn; gửi đến ID cao hơn"
+        },
+        {
+          "actor": "P4",
+          "at": 1798654108.4942026,
+          "detail": {},
+          "kind": "TIMEOUT",
+          "message": "P5 không phản hồi"
+        },
+        {
+          "actor": "P4",
+          "at": 1798654108.494261,
+          "detail": {},
+          "kind": "COORDINATOR",
+          "message": "P4 trở thành leader"
+        },
+        {
+          "actor": "P1",
+          "at": 1798654108.4954174,
+          "detail": {},
+          "kind": "LEADER",
+          "message": "Ghi nhận leader P4"
+        },
+        {
+          "actor": "P2",
+          "at": 1798654108.4970846,
+          "detail": {},
+          "kind": "LEADER",
+          "message": "Ghi nhận leader P4"
+        },
+        {
+          "actor": "P3",
+          "at": 1798654108.497993,
+          "detail": {},
+          "kind": "LEADER",
+          "message": "Ghi nhận leader P4"
+        },
+        {
+          "actor": "P5",
+          "at": 1798654109.002442,
+          "detail": {},
+          "kind": "START",
+          "message": "Socket server sẵn sàng"
+        },
+        {
+          "actor": "P5",
+          "at": 1798654109.0231822,
+          "detail": {
+            "targets": []
+          },
+          "kind": "ELECTION",
+          "message": "Bắt đầu bầu chọn; gửi đến ID cao hơn"
+        },
+        {
+          "actor": "P5",
+          "at": 1798654109.0232327,
+          "detail": {},
+          "kind": "COORDINATOR",
+          "message": "P5 trở thành leader"
+        },
+        {
+          "actor": "P1",
+          "at": 1798654109.027571,
+          "detail": {},
+          "kind": "LEADER",
+          "message": "Ghi nhận leader P5"
+        },
+        {
+          "actor": "P2",
+          "at": 1798654109.0284407,
+          "detail": {},
+          "kind": "LEADER",
+          "message": "Ghi nhận leader P5"
+        },
+        {
+          "actor": "P3",
+          "at": 1798654109.0292854,
+          "detail": {},
+          "kind": "LEADER",
+          "message": "Ghi nhận leader P5"
+        },
+        {
+          "actor": "P4",
+          "at": 1798654109.0308886,
+          "detail": {},
+          "kind": "LEADER",
+          "message": "Ghi nhận leader P5"
+        }
+      ],
+      "links": [],
+      "nodes": [
+        {
+          "detail": {
+            "algorithm": "Bully",
+            "electing": false,
+            "leader": "P5",
+            "priority": 1
+          },
+          "id": "P1",
+          "label": "P1",
+          "online": true
+        },
+        {
+          "detail": {
+            "algorithm": "Bully",
+            "electing": false,
+            "leader": "P5",
+            "priority": 2
+          },
+          "id": "P2",
+          "label": "P2",
+          "online": true
+        },
+        {
+          "detail": {
+            "algorithm": "Bully",
+            "electing": false,
+            "leader": "P5",
+            "priority": 3
+          },
+          "id": "P3",
+          "label": "P3",
+          "online": true
+        },
+        {
+          "detail": {
+            "algorithm": "Bully",
+            "electing": false,
+            "leader": "P5",
+            "priority": 4
+          },
+          "id": "P4",
+          "label": "P4",
+          "online": true
+        },
+        {
+          "detail": {
+            "algorithm": "Bully",
+            "electing": false,
+            "leader": "P5",
+            "priority": 5
+          },
+          "id": "P5",
+          "label": "P5",
+          "online": true
+        }
+      ],
+      "result": {
+        "leader": "P5"
+      }
+    }
+  }
+}

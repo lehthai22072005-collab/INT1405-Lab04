@@ -1,0 +1,58 @@
+[P1] START: Socket server sẵn sàng
+[P2] START: Socket server sẵn sàng
+[P3] START: Socket server sẵn sàng
+[P4] START: Socket server sẵn sàng
+[P5] START: Socket server sẵn sàng
+[P5] ELECTION: Bắt đầu bầu chọn; gửi đến ID cao hơn
+[P5] COORDINATOR: P5 trở thành leader
+[P1] LEADER: Ghi nhận leader P5
+[P2] LEADER: Ghi nhận leader P5
+[P3] LEADER: Ghi nhận leader P5
+[P4] LEADER: Ghi nhận leader P5
+[P2] ELECTION: Bắt đầu bầu chọn; gửi đến ID cao hơn
+[P3] RECV_ELECTION: Nhận ELECTION từ P2
+[P3] ELECTION: Bắt đầu bầu chọn; gửi đến ID cao hơn
+[P2] OK: P3 còn sống và sẽ tiếp tục bầu chọn
+[P4] RECV_ELECTION: Nhận ELECTION từ P2
+[P4] ELECTION: Bắt đầu bầu chọn; gửi đến ID cao hơn
+[P2] OK: P4 còn sống và sẽ tiếp tục bầu chọn
+[P5] RECV_ELECTION: Nhận ELECTION từ P4
+[P4] RECV_ELECTION: Nhận ELECTION từ P3
+[P3] OK: P4 còn sống và sẽ tiếp tục bầu chọn
+[P5] ELECTION: Bắt đầu bầu chọn; gửi đến ID cao hơn
+[P5] COORDINATOR: P5 trở thành leader
+[P5] RECV_ELECTION: Nhận ELECTION từ P2
+[P4] OK: P5 còn sống và sẽ tiếp tục bầu chọn
+[P5] RECV_ELECTION: Nhận ELECTION từ P3
+[P3] OK: P5 còn sống và sẽ tiếp tục bầu chọn
+[P2] OK: P5 còn sống và sẽ tiếp tục bầu chọn
+[P1] LEADER: Ghi nhận leader P5
+[P2] LEADER: Ghi nhận leader P5
+[P3] LEADER: Ghi nhận leader P5
+[P4] LEADER: Ghi nhận leader P5
+[P4] HEARTBEAT_TIMEOUT: Không nhận heartbeat từ P5
+[P1] HEARTBEAT_TIMEOUT: Không nhận heartbeat từ P5
+[P1] ELECTION: Bắt đầu bầu chọn; gửi đến ID cao hơn
+[P2] RECV_ELECTION: Nhận ELECTION từ P1
+[P1] OK: P2 còn sống và sẽ tiếp tục bầu chọn
+[P3] RECV_ELECTION: Nhận ELECTION từ P1
+[P1] OK: P3 còn sống và sẽ tiếp tục bầu chọn
+[P4] RECV_ELECTION: Nhận ELECTION từ P1
+[P1] OK: P4 còn sống và sẽ tiếp tục bầu chọn
+[P1] TIMEOUT: P5 không phản hồi
+[P2] HEARTBEAT_TIMEOUT: Không nhận heartbeat từ P5
+[P3] HEARTBEAT_TIMEOUT: Không nhận heartbeat từ P5
+[P4] HEARTBEAT_TIMEOUT: Không nhận heartbeat từ P5
+[P4] ELECTION: Bắt đầu bầu chọn; gửi đến ID cao hơn
+[P4] TIMEOUT: P5 không phản hồi
+[P4] COORDINATOR: P4 trở thành leader
+[P1] LEADER: Ghi nhận leader P4
+[P2] LEADER: Ghi nhận leader P4
+[P3] LEADER: Ghi nhận leader P4
+[P5] START: Socket server sẵn sàng
+[P5] ELECTION: Bắt đầu bầu chọn; gửi đến ID cao hơn
+[P5] COORDINATOR: P5 trở thành leader
+[P1] LEADER: Ghi nhận leader P5
+[P2] LEADER: Ghi nhận leader P5
+[P3] LEADER: Ghi nhận leader P5
+[P4] LEADER: Ghi nhận leader P5
